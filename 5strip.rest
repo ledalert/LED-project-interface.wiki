@@ -20,3 +20,5 @@ Initially we want to just control a static light so the data structure would be 
 Notes
 =====
 The mapping is a configuration item and should be decoupled a bit from the state of the lamp. If we control many lamps they may share the same mapping but they may have different states.
+
+As an example, here is part of a python program used in a headless interface for 5strip: https://gist.github.com/Mikael-Lovqvist/70c2c1ffc38ea23af2661ea138cc4c28
