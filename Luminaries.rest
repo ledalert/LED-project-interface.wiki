@@ -33,4 +33,4 @@ Example luminary
 ================
 Here is a photograph of a luminary using the 5strip project
 
-.. image:: ../led_bar.jpg
+.. image:: https://raw.githubusercontent.com/wiki/ledalert/LED-project-interface/led_bar.jpg
