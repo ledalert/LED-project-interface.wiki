@@ -1,0 +1,10 @@
+Rudimentary
+===========
+
+Rudimentary controls could be sliders and flash buttons, similar to a regular light controller such as this one
+
+.. image:: https://images-na.ssl-images-amazon.com/images/I/717kj%2BPEWhL._AC_SL1500_.jpg
+
+But then we should also have a way to define sequences.
+This could be as simple as a table where each row is the time it stops there, how fast it advances to next row,
+what method it uses (LERP or cut for starters), and what the value (strength or color) is.
