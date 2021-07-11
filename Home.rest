@@ -1,0 +1,6 @@
+Welcome to the LED-project-interface wiki!
+
+Brief
+=====
+This project aims to create a GUI for controlling various LED devices.
+The project is still quite open ended but will be more detailed as it matures.
