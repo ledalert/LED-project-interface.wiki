@@ -28,3 +28,9 @@ Later properties of emitters:
 - Linearity
 - Color correction
 
+
+Example luminary
+================
+Here is a photograph of a luminary using the 5strip project
+
+.. image:: ../led_bar.jpg
